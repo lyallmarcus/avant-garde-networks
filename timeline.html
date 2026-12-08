@@ -6,7 +6,11 @@
 <title>Light, sound and ritual: events 1840–2010</title>
 <style>
 :root{--text-primary:#1f1e1c;--text-secondary:#6b6a65;--surface-1:#ffffff;--bg-neutral:#f1efe8;--border:#d3d1c7}
-body{margin:0;padding:12px 16px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--surface-1);color:var(--text-primary)}
+html,body{height:100%}
+body{margin:0;padding:12px 16px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--surface-1);color:var(--text-primary)}
+#box{flex:1;min-height:0;position:relative;overflow:hidden;border:1px solid var(--bg-neutral);border-radius:10px;margin-top:6px}
+#tm{display:block;width:100%;height:100%;touch-action:none}
+@media (max-width:700px){html,body{height:auto;overflow:visible}#box{flex:none;height:80vh}}
 h1{font-size:20px;font-weight:500;margin:0 0 6px}
 #tm text.ev{font-size:11.5px;fill:var(--text-primary);paint-order:stroke;stroke:var(--surface-1);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
 #tm text.pl{font-style:italic;fill:var(--text-secondary)}
@@ -17,11 +21,12 @@ h1{font-size:20px;font-weight:500;margin:0 0 6px}
 #tm path.lin{fill:none;stroke:var(--text-secondary);stroke-opacity:.45;stroke-width:1.2}
 #tm path.lin.on{stroke:var(--text-primary);stroke-opacity:1;stroke-width:2}
 #tm circle{cursor:pointer}
+#tm text.ev{cursor:grab}
 .row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--text-secondary);margin:4px 0}
 .row label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
 .row i{width:10px;height:10px;border-radius:50%;display:inline-block}
 .row b{font-weight:500;color:var(--text-primary);margin-right:4px}
-#cap{position:sticky;top:0;background:var(--surface-1);font-size:14px;color:var(--text-secondary);min-height:44px;padding:6px 0;line-height:1.5;z-index:2;border-bottom:1px solid var(--border)}
+#cap{background:var(--surface-1);font-size:14px;color:var(--text-secondary);min-height:44px;padding:6px 0;line-height:1.5;z-index:2;border-bottom:1px solid var(--border)}
 #cap strong{font-weight:500;color:var(--text-primary)}
 </style>
 </head>
@@ -33,9 +38,10 @@ h1{font-size:20px;font-weight:500;margin:0 0 6px}
 <label><input type="checkbox" id="planT" checked> Planned / unrealised (hollow)</label>
 <label><input type="checkbox" id="linT" checked> Lineage lines</label>
 </div>
-<div id="cap">Hover or tap an event to read about it. Drag events sideways if labels crowd.</div>
-<svg id="tm" width="100%" viewBox="0 0 1100 2810"></svg>
+<div id="cap">Hover or tap an event to read about it. Drag events sideways if labels crowd. Drag the background to pan; wheel or pinch to zoom.</div>
+<div id="box"><svg id="tm" viewBox="0 0 1100 2810"></svg></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="zoompan.js"></script>
 <script>
 const LN=[["c","Light, colour & sound","#1D9E75"],["p","Projection & film shows","#378ADD"],["e","Exhibitions & buildings","#888780"],["r","Rites, séances & ghosts","#D85A30"],["x","Psychedelic, rock & rave","#E24B4A"]];
 const LI=Object.fromEntries(LN.map((l,i)=>[l[0],i])),COL=Object.fromEntries(LN.map(l=>[l[0],l[2]]));
@@ -253,6 +259,7 @@ function draw(){
  g.attr("transform",d=>`translate(${d.x},${d.y})`);
 }
 draw();
+ZoomPan.svg(document.getElementById("tm"),document.getElementById("box"),()=>[1100,2810]);
 </script>
 </body>
 </html>

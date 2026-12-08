@@ -60,7 +60,7 @@ html,body{margin:0;height:100%;background:#ecE9e1;overflow:hidden;font-family:sy
    <button id="bfull" title="Full screen (F)">⛶</button>
   </div>
  </div>
- <div id="hint">drag to turn · ← → step · ↑ ↓ idea · V flat/3D · F full screen</div>
+ <div id="hint">drag to turn · shift-drag to pan · + − 0 zoom · ← → step · ↑ ↓ idea · V flat/3D · F full screen</div>
  <div id="title"></div>
  <div id="q"></div>
  <div id="scene"></div>
@@ -70,6 +70,7 @@ html,body{margin:0;height:100%;background:#ecE9e1;overflow:hidden;font-family:sy
  <div id="verdict"></div>
  <div id="legend"></div>
 </div>
+<script src="zoompan.js"></script>
 <script>
 {
 // ---------- sources ----------
@@ -128,7 +129,52 @@ const S={
  jenny:["Hans Jenny (Wikipedia)","https://en.wikipedia.org/wiki/Hans_Jenny_(cymatics)"],
  cymwiki:["Cymatics (Wikipedia)","https://en.wikipedia.org/wiki/Cymatics"],
  atariwiki:["Atari Video Music (Wikipedia)","https://en.wikipedia.org/wiki/Atari_Video_Music"],
- musvizwiki:["Music visualization (Wikipedia)","https://en.wikipedia.org/wiki/Music_visualization"]
+ musvizwiki:["Music visualization (Wikipedia)","https://en.wikipedia.org/wiki/Music_visualization"],
+ ford:["Lily Ford, the panorama and the balloon view (OpenLearn)","https://www.open.edu/openlearn/history-the-arts/visual-art/virtual-reality-19th-century-style-the-history-the-panorama-and-balloon-view"],
+ wikipano:["Romantic-era panoramas (Wikipedia)","https://en.wikipedia.org/wiki/Romantic-era_panoramas"],
+ romcirc:["Romantic Circles: the London panoramas","https://romantic-circles.org/node/31931"],
+ kieswweek:["Willamette Week on Kiesler's Film Guild Cinema","https://www.wweek.com/arts/2017/08/02/a-portland-vr-programmer-picks-up-where-a-1920s-film-visionary-left-off"],
+ filmguild:["Film Guild Cinema (Wikipedia)","https://en.wikipedia.org/wiki/Film_Guild_Cinema"],
+ keefer:["Keefer, 'Early 20th Century Abstract Cinema Immersive Environments' (e-flux, 2025)","https://www.e-flux.com/notes/660575/early-20th-century-abstract-cinema-immersive-environments"],
+ carrieres:["Carrières des Lumières: a place of history","https://carrieres-lumieres.com/en/bit-of-history"],
+ provence:["Provence tourism: Carrières des Lumières","https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/carrieres-des-lumieres-les-baux-de-provence-en-2853541"],
+ classprov:["Classique en Provence: the quarries' history","https://classiqueenprovence.fr/les-carrieres-de-lumiere-aux-baux-de-provence-toute-leur-histoire"],
+ artefake:["Artefake on Plécy and Svoboda","https://artefake.fr/carrieres-des-lumieres-venise-klein"],
+ francefr:["France.fr: behind the scenes of the Carrières","https://www.france.fr/fr/provence/liste/dans-les-coulisses-des-carrieres-de-lumieres-en-provence"],
+ dryer:["Ivan Dryer, Light Years: A Life with Laserium (IMERSA)","https://www.imersa.org/speakers/item/ivan-dryer"],
+ sloanmomi:["Sloan Science & Film: origins of the laser light show","https://scienceandfilm.org/articles/3222/origins-of-the-laser-light-show-at-momi"],
+ creativeboom:["Creative Boom on Lightroom","https://creativeboom.com/news/hockney-is-brighter-and-bolder-in-new-kings-cross-dynamic-art-space"],
+ ribaj:["RIBA Journal: Lightroom by Haworth Tompkins","https://ribaj.com/buildings/lightroom-haworth-tompkins-david-hockney-kings-cross-london"],
+ lr59:["59: Lightroom","https://59.studio/lightroom/"],
+ apsphere:["AP: Dolan's sketch becomes the Sphere (2023)","https://qz.com/james-dolans-sketch-of-the-sphere-becomes-reality-as-th-1850887287"],
+ imersasph:["IMERSA: Sphere of Influence","https://imersa.org/articles/item/sphere-of-influence-2"],
+ sciampep:["Scientific American: how ghostbusting became a Victorian pastime","https://www.scientificamerican.com/article/how-ghostbusting-became-a-victorian-pastime/"],
+ mfpep:["Mental Floss: Pepper's Ghost","https://www.mentalfloss.com/article/631857/peppers-ghost-optical-illusion-the-toast-of-victorian-london"],
+ jstorfuller:["JSTOR Daily: the serpentine career of Loie Fuller","https://daily.jstor.org/the-serpentine-career-of-loie-fuller"],
+ dtfuller:["Dance Teacher: Loie Fuller, special-effects visionary","https://dance-teacher.com/loie-fuller/"],
+ sperling:["Sperling, Loïe Fuller biographical essay","https://www.timelapsedance.com/loie-fuller-essay"],
+ halfuller:["'Chromo-culture': Fuller's dances and the force of light (HAL)","https://hal.archives-ouvertes.fr/hal-03372389"],
+ unimikie:["Kiesler's R.U.R. as immersive environment (Cinéma & Cie)","https://riviste.unimi.it/index.php/cinemaetcie/article/download/69-87/18784/62969"],
+ springerin:["Springerin: Kiesler's theatre work","https://springerin.at/en/2010/2/friedrich-kieslers-theaterschaffen/"],
+ esslinpis:["Erwin Piscator (Spartacus, quoting Esslin)","https://spartacus-educational.com/Erwin_Piscator.htm"],
+ filmportalpis:["Filmportal: Piscator's films for the stage","https://www.filmportal.de/en/print/378791"],
+ kinemaradok:["Kinema: Emil Radok and Polyekran","https://openjournals.uwaterloo.ca/index.php/kinema/article/download/1048/1185"],
+ theatergraph:["Monoskop: Theatergraph","https://monoskop.org/Theatergraph"],
+ muniradok:["Masaryk University: Svoboda, Radok and 'polyscenicness'","https://digilib.phil.muni.cz/_flysystem/fedora/pdf/115544.pdf"],
+ radokwiki:["Alfréd Radok (Wikipedia)","https://en.wikipedia.org/wiki/Alfr%C3%A9d_Radok"],
+ svobodasite:["Josef Svoboda: Polyekran, Polyvision, Diapolyekran","https://www.svoboda-scenograph.cz/en/polyekran-polyvision"],
+ monosvoboda:["Monoskop: Josef Svoboda (from Burian 1970)","https://monoskop.org/Josef_Svoboda"],
+ monopoly:["Monoskop: Diapolyekran at Expo 67","https://monoskop.org/Polyecran"],
+ ndlm:["National Theatre Prague: Laterna Magika","https://narodni-divadlo.cz/en/ensembles/laterna-magika/about-us"],
+ jrmanono:["Nono's spatial practice (JRMA), note on Laterna Magika","https://www.cambridge.org/core/journals/journal-of-the-royal-musical-association/article/multiplicity-fragmentation-simultaneity-soundspace-as-a-conveyor-of-meaning-and-theatrical-roots-in-luigi-nonos-early-spatial-practice/B0829DBFCAEB3E7672FBD3C8E77BBC75"],
+ intoltv:["Svoboda's Eidophor video in Intolleranza (journal note)","https://informahealthcare.com/doi/abs/10.1080/02690403.2015.1008869"],
+ nonoletter:["Nono, 'Lettre de Los Angeles' (slogans)","https://books.openedition.org/contrechamps/2489"],
+ wgbhintol:["WGBH Open Vault: Intolleranza (1965)","https://openvault.wgbh.org/catalog/V_A470E0F2F1A84AE0ABF9027874A695E4"],
+ canonsvob:["Canonbase: Josef Svoboda","https://canonbase.eu/wiki/Item:Q30729"],
+ zootv:["Zoo TV Tour (Wikipedia)","https://en.wikipedia.org/wiki/Zoo_TV_Tour"],
+ musionld:["Live Design: Peppaz Ghost (Musion at the Grammys)","https://www.livedesignonline.com/peppaz-ghost"],
+ tupacweek:["The Week: the Tupac 'hologram'","https://theweek.com/articles/476386/coachellas-astonishing-tupac-shakur-hologram-how-did"],
+ flammarion:["Flammarion, astronomer and psychical researcher (Encyclopedia.com)","https://encyclopedia.com/people/science-and-technology/astronomy-biographies/nicolas-camille-flammarion"]
 };
 // ---------- ideas ----------
 // node: {id, yr (label), nm, k (kind), tx (panel text), src, mem (from memory)}
@@ -220,7 +266,58 @@ const ID=[
     ["chl","jen","c","Cymatics revives Chladni's figures.",["cymwiki"]],
     ["vor","ata","p","Abstract light to music, now in a box for the home."],
     ["ata","viz","p","The first of many."]],
- v:"<b>Science first, then spirit, then the living room.</b> Colour organs and Chladni's figures began as physics. Theosophy's 'forms built by music' gave them a spiritual meaning that reached Kandinsky and Kupka, and abstract film carried the forms on. By 1977 a Pong engineer had put music visualisation in the home, with no doctrine at all."}
+ v:"<b>Science first, then spirit, then the living room.</b> Colour organs and Chladni's figures began as physics. Theosophy's 'forms built by music' gave them a spiritual meaning that reached Kandinsky and Kupka, and abstract film carried the forms on. By 1977 a Pong engineer had put music visualisation in the home, with no doctrine at all."},
+
+{t:"The frameless image",q:"What happens when a picture has no edge, and the viewer is inside it?",
+ n:[{id:"cav",yr:"c.30,000 BC",nm:"Painted caves by lamplight",k:"art",tx:"Animals painted across curved rock and ceilings, with no edge, all round the viewer. Marc Azéma argues flickering lamps made some of them seem to move. A hypothesis, not settled.",src:["azema","nprazema"]},
+    {id:"pla",yr:"c.375 BC",nm:"Plato's cave",k:"sci",mem:1,tx:"Prisoners who can see only the lit wall take its shadows for the whole world: an image with no edge, because they cannot turn round."},
+    {id:"pan",yr:"1787–93",nm:"Barker's panorama",k:"show",tx:"A 360° painting in a rotunda. A canopy hid its top edge and the skylight, the viewing platform hid the bottom: the frame was made big enough to hold the spectator.",src:["ford","wikipano","romcirc"]},
+    {id:"kie",yr:"1929",nm:"Kiesler's Film Guild Cinema",k:"art",tx:"A New York cinema built to project on the walls and ceiling as well as the screen, so the spectator could lose himself in endless, imaginary space.",src:["kieswweek","filmguild"]},
+    {id:"fis",yr:"1944",nm:"Fischinger's dome proposal",k:"av",tx:"After his three-screen Raumlichtkunst (1926), he proposed to Rebay a planetarium-like dome: a cosmic feeling of endless space without perspective, understood, he wrote, maybe with the third eye.",src:["keefer","cvmraum"]},
+    {id:"vor",yr:"1957–59",nm:"Belson and Jacobs' Vortex",k:"av",tx:"On the Morrison Planetarium dome Belson let no image touch the edge and showed no frame line or fixed point, so the audience seemed to float in space.",src:["keefer","belson"]},
+    {id:"svo",yr:"1958",nm:"Svoboda's Polyekran",k:"av",tx:"At Expo 58, Svoboda and Emil Radok's eight screens of film and slides. The opposite answer: the screens stay visible, and the images play against each other across them.",src:["monosvoboda","svobodasite"]},
+    {id:"coc",yr:"1959",nm:"Cocteau films Orpheus in the quarry",k:"art",tx:"Jean Cocteau shot The Testament of Orpheus in the disused Grands Fonds quarry in the Val d'Enfer (Hell Valley) at Les Baux: the site's first artistic use.",src:["carrieres","provence"]},
+    {id:"lsr",yr:"1973",nm:"Laserium",k:"show",tx:"Lasers played live to rock and classical music across the dome, first at Griffith Observatory, then in planetariums across the US and abroad: the frameless dome as a popular music venue.",src:["dryer","sloanmomi"]},
+    {id:"ple",yr:"1977",nm:"Plécy's Cathédrale d'Images",k:"av",tx:"Albert Plécy, in search of an 'image totale', projected giant images with music onto the quarry's walls, pillars and floor. One source says Svoboda inspired him in 1975.",src:["artefake","classprov","provence"]},
+    {id:"cul",yr:"2012",nm:"Carrières de Lumières",k:"av",tx:"Culturespaces took over Plécy's quarry and projects digitised paintings onto some 10,000 m² of rock inside the hill.",src:["classprov","francefr"]},
+    {id:"lig",yr:"2023",nm:"Lightroom, King's Cross",k:"av",tx:"A four-storey concrete box in the base of an office block, 'cavernous' to one critic, designed to be almost featureless: all four walls an unbroken projection surface, floor to ceiling, often the floor too.",src:["creativeboom","ribaj"]},
+    {id:"sph",yr:"2023",nm:"Sphere, Las Vegas",k:"av",tx:"An LED dome over 17,500 seats. Dolan: inside it you don't get told what to look at. MSG's Dibble called it a planetarium times ten.",src:["apsphere","imersasph"]}],
+ l:[["cav","pla","p","The cave again, now as philosophy."],
+    ["pla","pan","p","A total picture the viewer cannot step outside, now as a paid show."],
+    ["pan","kie","p","Edges hidden again, now for film."],
+    ["kie","fis","p","Endless space, again proposed for a film theatre."],
+    ["fis","vor","c","Both were sponsored by Rebay, and Belson turned to abstract film after seeing Fischinger's in 1946; no source shows he knew the dome proposal.",["keefer","belson"]],
+    ["vor","lsr","c","Garmire, whose laser art started Laserium, visited Belson; Laserium later played Vortex's own dome (1974).",["sloanmomi","dryer"]],
+    ["lsr","sph","p","The planetarium as a music venue, scaled up. Sphere's makers compare it to a planetarium but name other sources.",["imersasph"]],
+    ["coc","ple","c","The same quarry: the site's own history dates its artistic life from Cocteau's film.",["carrieres"]],
+    ["svo","ple","c","One source says Svoboda inspired Plécy in 1975; the quarry took his projection, not his separate screens.",["artefake"]],
+    ["ple","cul","d","Culturespaces took over Plécy's quarry and his format.",["classprov"]],
+    ["cul","lig","d","Lightroom's shows play in Europe through a partnership with Culturespaces.",["lr59"]]],
+ v:"<b>One device, changing reasons.</b> Take away the edge and the viewer is inside the picture. The panorama did it to make a place feel real; Fischinger hoped his dome would reach the third eye; Belson left no frame of reference at all; Lightroom and Sphere sell immersion as an experience. Two lines are traceable, the quarry's (Cocteau to Lightroom) and the dome's (Fischinger to Laserium); the rest is the same idea found again."},
+
+{t:"Projection meets the live performer",q:"How did projected light and film share the stage with living actors?",
+ n:[{id:"pep",yr:"1862",nm:"Pepper's ghost",k:"show",tx:"A reflected actor appears as a ghost among live ones, first in a Dickens adaptation at the Royal Polytechnic. Pepper opposed the spiritualists' 'deceptions'.",src:["sciampep","mfpep"]},
+    {id:"ful",yr:"1892",nm:"Loie Fuller",k:"av",tx:"Coloured light and lantern slides, including telescopic moon images, projected onto her swirling silk. Friend of the astronomer Flammarion, who spoke at the funeral of Spiritism's founder, Kardec.",src:["jstorfuller","dtfuller","sperling","flammarion"]},
+    {id:"kie",yr:"1923",nm:"Kiesler's R.U.R.",k:"art",tx:"In Berlin, a stage set of working media machines, including a mirror device that showed live actors in miniature: the stage as an immersive apparatus.",src:["unimikie","springerin"]},
+    {id:"pis",yr:"1925–29",nm:"Piscator's film theatre",k:"art",tx:"Newsreels, lantern slides of documents, statistics and film sequences set the political background behind live actors, from Trotz alledem! to Hoppla, wir leben!",src:["esslinpis","filmportalpis"]},
+    {id:"gan",yr:"1927",nm:"Gance's Polyvision",k:"av",tx:"Three screens side by side for the finale of Napoléon: the multi-screen image.",src:["kinemaradok"]},
+    {id:"bur",yr:"1936",nm:"Burian's Theatergraph",k:"av",tx:"In Prague, E. F. Burian and Miroslav Kouřil projected film and slides on a transparent screen in front of the actors, first in Spring Awakening.",src:["theatergraph","muniradok"]},
+    {id:"lm",yr:"1958",nm:"Laterna Magika",k:"av",tx:"Alfréd Radok and Josef Svoboda fused live actors and dancers with film on moving screens for Czechoslovakia's pavilion at Expo 58. Svoboda: actors and film cannot exist without each other.",src:["ndlm","monosvoboda","canonsvob"]},
+    {id:"int",yr:"1965",nm:"Intolleranza, Boston",k:"av",tx:"For Nono's opera Svoboda projected live video of the streets outside on an Eidophor screen, and added political slogans to the projections.",src:["intoltv","nonoletter","wgbhintol"]},
+    {id:"dia",yr:"1967",nm:"Diapolyekran",k:"av",tx:"At Expo 67, 112 rotating cubes with two slide projectors each, 15,000 slides in eleven minutes: The Creation of the World.",src:["monopoly","svobodasite"]},
+    {id:"zoo",yr:"1992–93",nm:"Zoo TV",k:"av",tx:"U2 on stage among video walls of live camera, satellite TV and flashing slogans: projection and performer again, at stadium scale.",src:["zootv"]},
+    {id:"mus",yr:"2006–12",nm:"Musion: Gorillaz, then Tupac",k:"show",tx:"A projected foil makes cartoon Gorillaz and a virtual Madonna (2006), then a dead Tupac (2012), appear on stage beside live performers.",src:["musionld","tupacweek"]}],
+ l:[["pep","ful","p","Light effects with a live performer, again."],
+    ["ful","kie","p","The stage as a machine of light, again."],
+    ["kie","pis","p","Media on the Berlin stage in the same years; no hand-over shown."],
+    ["pis","bur","c","Bablet groups the Theatergraph with Piscator's research; Czech historians say it built on Piscator, Brecht and Meyerhold.",["theatergraph","muniradok"]],
+    ["bur","lm","d","Radok joined Burian's theatre in 1940; Kouřil compared the two forms.",["radokwiki","muniradok"]],
+    ["gan","lm","c","A historian traces Polyekran, its sister form, to Gance.",["kinemaradok"]],
+    ["lm","int","d","Svoboda carried the Laterna Magika principle into his opera designs.",["jrmanono"]],
+    ["lm","dia","d","The same team, Svoboda and Emil Radok, at the next world's fair.",["svobodasite"]],
+    ["int","zoo","p","Live video and projected slogans with performers, again; no hand-over shown."],
+    ["pep","mus","d","Musion's Eyeliner is a modern Pepper's ghost.",["musionld"]]],
+ v:"<b>Theatre's own line, and its reasons are political.</b> From Piscator's newsreels to Burian's Theatergraph and Laterna Magika the hand-over is documented, and the aims are agitation, a state's showcase and the fusion of actor and film. Svoboda's approach was anti-illusionist. The magic sits at the two ends: Fuller, friend of a Spiritist astronomer, and Pepper's ghost, which came back as Tupac."}
 ];
 // ---------- look ----------
 const KIND={sci:["Science & philosophy","#3f7f6e"],occ:["Occult & Theosophy","#5b2a86"],art:["Art & ideas","#c27a12"],av:["Light, film & AV","#2f6db5"],show:["Shows & magic","#7a5230"]};
@@ -228,8 +325,10 @@ const EV={d:["Took it from","#1D9E75","","documented"],c:["Likely","#0e8fa0","10
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let ii=0,step=0,flat=false,lastDrag=-1e9,K=1,cards=[],nodes=[],lines=[],thread=null;
-function fit(){K=Math.min(innerWidth/1920,innerHeight/1080);const st=$("stage");st.style.transform=`scale(${K})`;st.style.left=((innerWidth-1920*K)/2)+"px";st.style.top=((innerHeight-1080*K)/2)+"px";}
-addEventListener("resize",fit);
+// fit the slide to the window, then zoom and pan it (zoompan.js); plain drags still turn the scene, so pan with shift-drag or right-drag
+let zp=null;function fit(){if(zp)return zp.update();const st=$("stage");zp=ZoomPan({box:document.body,events:document.body,controls:document.body,rect:()=>({left:0,top:0,width:innerWidth,height:innerHeight}),size:()=>[1920,1080],vertical:true,ctlStyle:{position:"fixed",top:"50%",right:"8px",transform:"translateY(-50%)"},
+ canPan:e=>(e.shiftKey||e.button===2)&&!e.target.closest("a,button,input,select,textarea,label,.zp-ctl"),
+ apply:(s,tx,ty)=>{K=s;st.style.left="0px";st.style.top="0px";st.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;}});}
 $("pick").innerHTML=ID.map((c,i)=>`<option value="${i}">${i+1}. ${esc(c.t)}</option>`).join("");
 $("legend").innerHTML=Object.values(EV).map(([t,c,da,sub])=>`<span><svg width="38" height="12"><line x1="2" y1="6" x2="36" y2="6" stroke="${c}" stroke-width="4" stroke-dasharray="${da}" stroke-linecap="round"/></svg>${t} <span style="color:#a3a198">(${sub})</span></span>`).join("")
  +`<span class="sep"></span>`+Object.values(KIND).map(([t,c])=>`<span><i style="background:${c}"></i>${t}</span>`).join("");
@@ -330,7 +429,7 @@ function full(){if(document.fullscreenElement)document.exitFullscreen();else if(
 $("bfull").onclick=full;
 // drag to turn; click a card to focus
 let drag=null;
-$("stage").addEventListener("pointerdown",e=>{if(e.target.closest("#top,#panel,#verdict,#legend"))return;drag={x:e.clientX,y:e.clientY,moved:false,card:e.target.closest(".card")};});
+$("stage").addEventListener("pointerdown",e=>{if(e.shiftKey||e.button===2||e.target.closest("#top,#panel,#verdict,#legend"))return;drag={x:e.clientX,y:e.clientY,moved:false,card:e.target.closest(".card")};});
 addEventListener("pointermove",e=>{if(!drag)return;const dx=(e.clientX-drag.x)/K,dy=(e.clientY-drag.y)/K;if(!drag.moved&&Math.hypot(dx,dy)>5){drag.moved=true;$("scene").classList.add("drag");}
  if(drag.moved){if(vw>0.5){rotT+=(dx*0.006+dy*0.004);rot=rotT;}else if(!flat){psiB=Math.max(-0.75,Math.min(0.75,psiB+dx*0.0022));}drag.x=e.clientX;drag.y=e.clientY;lastDrag=performance.now();}});
 addEventListener("pointerup",()=>{if(drag&&!drag.moved&&drag.card){step=+drag.card.dataset.i+1;draw();}drag=null;$("scene").classList.remove("drag");});

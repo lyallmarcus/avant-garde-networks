@@ -60,8 +60,9 @@ html,body{margin:0;height:100%;background:#ecE9e1;overflow:hidden;font-family:sy
  <div id="panels"></div>
  <div id="verdict"></div>
  <div id="legend"></div>
- <div id="hint">← → step · ↑ ↓ chain · F full screen</div>
+ <div id="hint">← → step · ↑ ↓ chain · + − 0 zoom, drag to pan · F full screen</div>
 </div>
+<script src="zoompan.js"></script>
 <script>
 // ---------- sources ----------
 const S={
@@ -313,8 +314,9 @@ const DOM={o:["Occult & Theosophy","#5b2a86"],c:["Counterculture & ideas","#c27a
 const EV={k:["Met or worked together","#1D9E75",""],w:["Saw the work in person","#0e8fa0","10 6"],b:["Through a book","#8a8780","3 7"]};
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;");
 let ci=0,step=0;
-function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080),st=$("stage");st.style.transform=`scale(${k})`;st.style.left=((innerWidth-1920*k)/2)+"px";st.style.top=((innerHeight-1080*k)/2)+"px";}
-addEventListener("resize",fit);
+// fit the slide to the window, then zoom and pan it (zoompan.js)
+let zp=null;function fit(){if(zp)return zp.update();const st=$("stage");zp=ZoomPan({box:document.body,events:document.body,controls:document.body,rect:()=>({left:0,top:0,width:innerWidth,height:innerHeight}),size:()=>[1920,1080],vertical:true,ctlStyle:{position:"fixed",top:"50%",right:"8px",transform:"translateY(-50%)"},
+ apply:(s,tx,ty)=>{st.style.left="0px";st.style.top="0px";st.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;}});}
 $("pick").innerHTML=CH.map((c,i)=>`<option value="${i}">${i+1}. ${esc(c.t)}</option>`).join("");
 $("legend").innerHTML=Object.values(EV).map(([t,c,da])=>`<span><svg width="40" height="12"><line x1="2" y1="6" x2="38" y2="6" stroke="${c}" stroke-width="4" stroke-dasharray="${da}" stroke-linecap="round"/></svg>${t}</span>`).join("")
  +`<span class="sep"></span>`+Object.values(DOM).map(([t,c])=>`<span><i style="background:${c}"></i>${t}</span>`).join("");

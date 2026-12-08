@@ -6,7 +6,8 @@
 <title>Esoteric sources of the avant-garde: proximity through time</title>
 <style>
 :root{--text-primary:#1f1e1c;--text-secondary:#6b6a65;--surface-1:#ffffff;--bg-neutral:#f1efe8;--border:#d3d1c7}
-body{margin:0;padding:12px 16px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--surface-1);color:var(--text-primary)}
+html,body{height:100%}
+body{margin:0;padding:12px 16px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--surface-1);color:var(--text-primary)}
 h1{font-size:20px;font-weight:500;margin:0 0 2px}
 .sub{font-size:13px;color:var(--text-secondary);margin-bottom:6px;max-width:960px;line-height:1.4}
 .row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--text-secondary);margin:5px 0;align-items:center}
@@ -15,13 +16,14 @@ h1{font-size:20px;font-weight:500;margin:0 0 2px}
 .row b{font-weight:500;color:var(--text-primary);margin-right:2px}
 select,input[type=text],button{font:inherit;font-size:13px;padding:3px 7px;border:1px solid var(--border);border-radius:6px;background:#fff;color:var(--text-primary)}
 button{cursor:pointer;background:var(--bg-neutral)}button.on{background:#1f1e1c;color:#fff}
-#wrap{display:flex;gap:14px;align-items:flex-start}
-#plot{flex:1;min-width:0;position:relative}
-#sv{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;background:#fbfaf7;border:1px solid var(--bg-neutral);border-radius:10px;display:block}
-#zoomui{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
-#zoomui button{width:30px;height:30px;padding:0;font-size:17px;line-height:1;background:#fff}
+#wrap{flex:1;min-height:0;display:flex;gap:14px;align-items:stretch;margin-top:4px}
+#plot{flex:1;min-width:0;min-height:0;position:relative}
+#sv{width:100%;height:100%;box-sizing:border-box;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;background:#fbfaf7;border:1px solid var(--bg-neutral);border-radius:10px;display:block}
+#zoomui{position:absolute;right:10px;top:10px;display:grid;grid-template-columns:repeat(3,30px);gap:3px}
+#zoomui button{width:30px;height:30px;padding:0;font-size:16px;line-height:1;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
+#zoomui span{width:30px;height:30px}
 #help{position:absolute;left:10px;top:8px;font-size:11.5px;color:var(--text-secondary);background:rgba(251,250,247,.85);padding:2px 6px;border-radius:5px;pointer-events:none}
-#side{width:300px;flex:none;font-size:13px;position:sticky;top:8px;max-height:94vh;overflow:auto;border-left:1px solid var(--border);padding-left:12px}
+#side{width:300px;flex:none;font-size:13px;overflow:auto;border-left:1px solid var(--border);padding-left:12px}
 #side h2{font-size:16px;font-weight:500;margin:0}
 #side h3{font-size:13px;font-weight:500;margin:10px 0 2px}
 #side .meta{color:var(--text-secondary);margin:2px 0 6px}
@@ -38,7 +40,7 @@ svg circle.p{stroke:#fff;stroke-width:1;cursor:pointer}
 svg line.lk{stroke-linecap:round;pointer-events:visibleStroke;cursor:pointer}
 svg text.cl{font-size:12px;font-weight:600;cursor:pointer;paint-order:stroke;stroke:#fbfaf7;stroke-width:4px;stroke-linejoin:round;letter-spacing:.02em}
 #tip{position:fixed;pointer-events:none;background:rgba(31,30,28,.93);color:#fff;font-size:12px;padding:5px 8px;border-radius:6px;display:none;max-width:280px;line-height:1.35;z-index:9}
-@media (max-width:860px){#wrap{flex-direction:column}#side{width:auto;border-left:none;border-top:1px solid var(--border);padding:8px 0 0;position:static;max-height:none}}
+@media (max-width:860px){html,body{height:auto;overflow:visible}#wrap{flex-direction:column;flex:none}#plot{flex:none;height:70vh}#side{width:auto;border-left:none;border-top:1px solid var(--border);padding:8px 0 0;position:static;max-height:none}}
 </style>
 </head>
 <body>
@@ -60,7 +62,7 @@ svg text.cl{font-size:12px;font-weight:600;cursor:pointer;paint-order:stroke;str
  <b style="margin-left:6px">Colour</b><select id="ac"><option value="cat">Category</option><option value="eso">Esoteric involvement</option><option value="mav">Maven score</option></select>
  <label><input type="checkbox" id="alll"> All links</label>
 </div>
-<div class="row"><b>Circles</b><label><input type="checkbox" id="circ" checked> Show circles &amp; movements</label><details id="cdet"><summary style="cursor:pointer">choose…</summary><div id="clist" style="display:flex;flex-wrap:wrap;gap:4px 12px;max-width:900px;padding:4px 0"></div></details>
+<div class="row"><b>Circles</b><label><input type="checkbox" id="circ"> Show circles &amp; movements</label><details id="cdet"><summary style="cursor:pointer">choose…</summary><div id="clist" style="display:flex;flex-wrap:wrap;gap:4px 12px;max-width:900px;padding:4px 0"></div></details>
  <details id="sty"><summary style="cursor:pointer">look…</summary><div style="display:flex;flex-wrap:wrap;gap:4px 16px;padding:4px 0">
   <label>Shape <select id="s_mode"><option value="tree">joined (tree)</option><option value="hull">enclosing outline</option><option value="dots">separate dots</option></select></label>
   <label>Size <input type="range" id="s_size" min="5" max="40" step="1"></label>
@@ -74,9 +76,9 @@ svg text.cl{font-size:12px;font-weight:600;cursor:pointer;paint-order:stroke;str
   <label>Fog <input type="range" id="s_fog" min="0" max=".95" step=".05"></label>
   <code id="s_out" style="font-size:11px;color:#6b6a65"></code></div></details></div>
 <div id="wrap">
- <div id="plot"><svg id="sv" width="100%"></svg>
-  <div id="zoomui"><button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zfit" title="Reset zoom">⤢</button></div>
-  <div id="help">scroll / pinch: zoom · drag: rotate · shift-drag or right-drag: pan · double-click a person: fly to them</div>
+ <div id="plot"><svg id="sv"></svg>
+  <div id="zoomui"><button id="zin" title="Zoom in (+)">+</button><button id="pu" title="Pan up">↑</button><button id="zout" title="Zoom out (−)">−</button><button id="pl" title="Pan left">←</button><button id="zfit" title="Fit the whole field (0)">⤢</button><button id="pr" title="Pan right">→</button><span></span><button id="pd" title="Pan down">↓</button><span></span></div>
+  <div id="help">scroll / pinch: zoom · drag: rotate · shift-drag or right-drag: pan · arrows: pan · double-click a person: fly to them</div>
  </div>
  <div id="side"></div>
 </div>
@@ -303,9 +305,14 @@ function stopSpin(){if(spin){spin.stop();spin=null;$("spin").classList.remove("o
 $("spin").onclick=()=>{if(spin)return stopSpin();$("spin").classList.add("on");if(!pitch)pitch=.3;setBtns("");spin=d3.timer(()=>{yaw+=.005;render();});};
 // zoom about a screen point (mouse wheel, pinch, buttons)
 function zoomAt(f,px,py){const nk=Math.max(.5,Math.min(14,zk*f));f=nk/zk;zx=(zx-(px-CX))*f+(px-CX);zy=(zy-(py-CY))*f+(py-CY);zk=nk;render();}
-function svgPt(e){const r=svg.node().getBoundingClientRect();return [(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height];}
+function svgPt(e){const m=svg.node().getScreenCTM();if(!m){const r=svg.node().getBoundingClientRect();return [(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height];}const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse());return [q.x,q.y];}
 svg.on("wheel",e=>{e.preventDefault();const [px,py]=svgPt(e);zoomAt(Math.exp(-e.deltaY*.0011),px,py);},{passive:false});
 $("zin").onclick=()=>zoomAt(1.5,CX,CY);$("zout").onclick=()=>zoomAt(1/1.5,CX,CY);$("zfit").onclick=()=>tween({zk:1,zx:0,zy:0},600);
+// pan buttons and keys: move the view a fifth of the field
+const panBy=(dx,dy)=>{zx+=dx;zy+=dy;render();};
+$("pu").onclick=()=>panBy(0,H/5);$("pd").onclick=()=>panBy(0,-H/5);$("pl").onclick=()=>panBy(W/5,0);$("pr").onclick=()=>panBy(-W/5,0);
+addEventListener("keydown",e=>{const t=e.target.tagName;if(t==="INPUT"||t==="SELECT"||t==="TEXTAREA"||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==="+"||e.key==="=")zoomAt(1.5,CX,CY);else if(e.key==="-")zoomAt(1/1.5,CX,CY);else if(e.key==="0")tween({zk:1,zx:0,zy:0},600);else return;e.preventDefault();});
 function flyTo(n){const k=Math.max(zk,3.2);const [x,y]=proj(n.X,n.Y,n.Z);const bx=(x-zx-CX)/zk,by=(y-zy-CY)/zk;tween({zk:k,zx:-bx*k,zy:-by*k},800);}
 // pointer handling: one pointer drag = rotate (or pan with shift / right button); two pointers = pinch zoom + pan
 const ptrs=new Map();let mode0=null,last=null,pinch0=null,moved=0;

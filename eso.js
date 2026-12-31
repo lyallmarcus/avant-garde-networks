@@ -8,7 +8,7 @@
 window.NETESO={
 "Swedenborg":[2,"Visionary mystic"],"William Blake":[2,"Visionary; Swedenborgian"],"Eliphas Lévi":[2,"Ritual magician"],
 "Hilla Rebay":[1,"Theosophy, Buddhism and astrology shaped her art and advocacy"],"Frank Lloyd Wright":[1,"Wife Olgivanna was Gurdjieff's pupil; Gurdjieff visited Taliesin (from memory)","b"],
-"John Lennon":[1,"Maharishi's TM, 1968; Crowley on the Sgt Pepper cover","b"],"Mick Jagger":[1,"Scored Anger's Invocation of My Demon Brother","b"],"Jimmy Page":[2,"Crowley collector; bought Boleskine; ran an occult bookshop"],
+"Harry Bertoia":[1,"Meditation, stargazing and 'thought-transfer' experiments with the Fischingers (Moritz, 1981)","b"],"John Lennon":[1,"Maharishi's TM, 1968; Crowley on the Sgt Pepper cover","b"],"Mick Jagger":[1,"Scored Anger's Invocation of My Demon Brother","b"],"Jimmy Page":[2,"Crowley collector; bought Boleskine; ran an occult bookshop"],
 "Marianne Faithfull":[1,"Lilith in Lucifer Rising","b"],"Hitchcock siblings":[1,"Funded Leary's League for Spiritual Discovery at Millbrook","b"],"David Bowie":[1,"Crowley and Kabbalah in his 1970s lyrics"],
 "Daevid Allen":[1,"Gong's invented mythology and spiritual framing","b"],"Gong":[1,"Radio Gnome mythology","b"],"Kirkpatrick Brice":[2,"Theosophist"],"Thomas Edison":[2,"Joined the Theosophical Society, 1878 (inactive)"],
 "Blavatsky":[2,"Founder of Theosophy"],"Olcott":[2,"Co-founder"],"W.Q. Judge":[2,"Co-founder"],"A.P. Sinnett":[2,"Theosophist"],"Anna Kingsford":[2,"Theosophist; Hermetic Society"],"George Russell (AE)":[2,"Theosophist"],

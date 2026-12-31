@@ -295,6 +295,8 @@ window.NETYEARS={
 "Ian Sommerville":[1959,1976],
 "David Mancuso":[1965,2000],
 "Stan VanDerBeek":[1955,1984],
+"Harry Bertoia":[1937,1978],
+"Charles & Ray Eames":[1941,1988],
 "Goa Gil":[1966,2000],
 "Raja Ram":[1969,2000],
 "David Curtis":[1966,2020],

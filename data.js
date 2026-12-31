@@ -299,6 +299,8 @@ const N=[
 ["Ian Sommerville","v",6],
 ["David Mancuso","k",6],
 ["Stan VanDerBeek","v",6],
+["Harry Bertoia","v",5],
+["Charles & Ray Eames","v",5],
 ["Goa Gil","k",7],
 ["Raja Ram","k",7],
 ["David Curtis","v",6],
@@ -847,6 +849,12 @@ D("Tim Lawrence","David Mancuso","Co-hosted Loft-style parties with Mancuso in L
 D("Colleen 'Cosmo' Murphy","David Mancuso","Co-founded Lucky Cloud with Mancuso and Lawrence; first went to the Loft in 1991"),
 I("Tim Lawrence","Arthur Russell","Wrote Hold On to Your Dreams, his biography"),
 G("AntiVJ (Joanie Lemercier)","Robert Henke (Monolake)","Monolake's music scores Lemercier's Light Canvas")
+,D("Harry Bertoia","Oskar Fischinger","Close friends in Los Angeles from 1944; the couples meditated, stargazed and tried 'thought-transfer' (Moritz, 1981)")
+,G("Hilla Rebay","Harry Bertoia","Bought about 100 of his monoprints in 1943 and told Fischinger about him")
+,D("Harry Bertoia","Charles & Ray Eames","Worked with them on molded plywood at Evans Products, 1943–46; left over lack of credit")
+,G("Charles & Ray Eames","Buckminster Fuller","Glimpses of the USA screened on seven screens inside Fuller's dome, Moscow 1959")
+,D("Buckminster Fuller","Stan VanDerBeek","Met at Black Mountain College; a deep influence on his Movie-Drome")
+,D("Josef Albers","Buckminster Fuller","Albers brought Fuller to teach at Black Mountain, 1948")
 ];
 const LAB=["Precursors & early Victorian (to 1860)","High Victorian (1860–1900)","Edwardian & pre-war (1900–1918)","Post-WW1: the 1920s","Inter-war: the 1930s","War & post-WW2: 1940s–50s","1960s & 70s","1980s & 90s: post-punk, industrial & rave","2000s–2020s: live cinema & AV"];
 window.NETDATA={CAT,N,E,LAB};

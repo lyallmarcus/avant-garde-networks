@@ -322,5 +322,12 @@ window.CONCEPTS.E=[
 ["a_exp","a_video","d","Jud Yalkut came by Global Village often and showed films there; Stern saw Tambellini's black-and-white performances at the Gate Theatre and at Vision and Television, where USCO also showed (Stern, 1999)","k",["sternint","londonchron"]],
 ["a_video","a_vj","c","Live switching across a wall of monitors anticipates VJ multi-screen mixing; no direct link recorded"],
 ["a_wilfred","a_video","c","One dealer carried light art into video: Howard Wise showed Wilfred's lumia beside Cassen, Stern and USCO in Lights in Orbit (Feb 1967), added Paik's and Tambellini's TV works in Festival of Lights (Dec 1967), staged TV as a Creative Medium (1969), then founded Electronic Arts Intermix","",["sturkenlio","sturkenfol","liocat","gigexh"]],
-["a_mandala","a_video","d","Gigliotti, an original Videofreex member, names Belson and the Whitneys among video art's sources; Belson's films were screened at the 1970 Alternate Media Conference (Goddard College), which he attended","w",["gigexh"]]
+["a_mandala","a_video","d","Gigliotti, an original Videofreex member, names Belson and the Whitneys among video art's sources; Belson's films were screened at the 1970 Alternate Media Conference (Goddard College), which he attended","w",["gigexh"]],
+["a_cineo","a_raum","p","Several synchronised projectors round or beside the audience, 26 years apart; nothing shows Fischinger knew the Cinéorama"],
+["a_poly","a_raum","p","Moholy's text came out in 1925, a year before Fischinger's multi-projector shows; no source links them","",["polycine"]],
+["a_poly","a_vortex","p","A curved, spherical screen for several projections, proposed 32 years before Vortex","",["polycine"]],
+["a_bmc","a_glimpses","d","Glimpses was projected inside Fuller's geodesic dome","",["bauimag"]],
+["a_bmc","a_drome","d","VanDerBeek befriended Fuller, Cage and Cunningham at Black Mountain, all deeply influential on him","k",["umbcvdb"]],
+["a_drome","a_exp","d","VanDerBeek, credited with coining 'expanded cinema', is a central case in Youngblood's book (1970)"],
+["a_vortex","a_glimpses","p","The same years, two routes to images all round: visual music in a planetarium, Cold War information design in a dome","",["colomina"]],
 ];

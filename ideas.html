@@ -135,7 +135,11 @@ const S={
  romcirc:["Romantic Circles: the London panoramas","https://romantic-circles.org/node/31931"],
  kieswweek:["Willamette Week on Kiesler's Film Guild Cinema","https://www.wweek.com/arts/2017/08/02/a-portland-vr-programmer-picks-up-where-a-1920s-film-visionary-left-off"],
  filmguild:["Film Guild Cinema (Wikipedia)","https://en.wikipedia.org/wiki/Film_Guild_Cinema"],
- keefer:["Keefer, 'Early 20th Century Abstract Cinema Immersive Environments' (e-flux, 2025)","https://www.e-flux.com/notes/660575/early-20th-century-abstract-cinema-immersive-environments"],
+ cineowiki:["Wikipedia: Cinéorama","https://en.wikipedia.org/wiki/Cin%C3%A9orama"],
+vicineo:["Victorian Cinema: Grimoin-Sanson","https://www.victorian-cinema.net/grimoinsanson"],
+umbcvdb:["UMBC: VanDerBeek and the Movie-Drome","https://coeit.umbc.edu/csee-news/post/119999/"],
+rhizvdb:["Rhizome: the Movie-Drome","https://old.rhizome.org/editorial/2012/jul/11/vanderbeek"],
+keefer:["Keefer, 'Early 20th Century Abstract Cinema Immersive Environments' (e-flux, 2025)","https://www.e-flux.com/notes/660575/early-20th-century-abstract-cinema-immersive-environments"],
  carrieres:["Carrières des Lumières: a place of history","https://carrieres-lumieres.com/en/bit-of-history"],
  provence:["Provence tourism: Carrières des Lumières","https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/carrieres-des-lumieres-les-baux-de-provence-en-2853541"],
  classprov:["Classique en Provence: the quarries' history","https://classiqueenprovence.fr/les-carrieres-de-lumiere-aux-baux-de-provence-toute-leur-histoire"],
@@ -272,11 +276,13 @@ const ID=[
  n:[{id:"cav",yr:"c.30,000 BC",nm:"Painted caves by lamplight",k:"art",tx:"Animals painted across curved rock and ceilings, with no edge, all round the viewer. Marc Azéma argues flickering lamps made some of them seem to move. A hypothesis, not settled.",src:["azema","nprazema"]},
     {id:"pla",yr:"c.375 BC",nm:"Plato's cave",k:"sci",mem:1,tx:"Prisoners who can see only the lit wall take its shadows for the whole world: an image with no edge, because they cannot turn round."},
     {id:"pan",yr:"1787–93",nm:"Barker's panorama",k:"show",tx:"A 360° painting in a rotunda. A canopy hid its top edge and the skylight, the viewing platform hid the bottom: the frame was made big enough to hold the spectator.",src:["ford","wikipano","romcirc"]},
+    {id:"cin",yr:"1900",nm:"Grimoin-Sanson's Cinéorama",k:"show",tx:"Ten synchronised projectors threw a filmed balloon ride onto a 360° screen at the Paris Exposition: a panorama with moving pictures. The arc lamps ran so hot it barely worked.",src:["cineowiki","vicineo"]},
     {id:"kie",yr:"1929",nm:"Kiesler's Film Guild Cinema",k:"art",tx:"A New York cinema built to project on the walls and ceiling as well as the screen, so the spectator could lose himself in endless, imaginary space.",src:["kieswweek","filmguild"]},
     {id:"fis",yr:"1944",nm:"Fischinger's dome proposal",k:"av",tx:"After his three-screen Raumlichtkunst (1926), he proposed to Rebay a planetarium-like dome: a cosmic feeling of endless space without perspective, understood, he wrote, maybe with the third eye.",src:["keefer","cvmraum"]},
     {id:"vor",yr:"1957–59",nm:"Belson and Jacobs' Vortex",k:"av",tx:"On the Morrison Planetarium dome Belson let no image touch the edge and showed no frame line or fixed point, so the audience seemed to float in space.",src:["keefer","belson"]},
     {id:"svo",yr:"1958",nm:"Svoboda's Polyekran",k:"av",tx:"At Expo 58, Svoboda and Emil Radok's eight screens of film and slides. The opposite answer: the screens stay visible, and the images play against each other across them.",src:["monosvoboda","svobodasite"]},
     {id:"coc",yr:"1959",nm:"Cocteau films Orpheus in the quarry",k:"art",tx:"Jean Cocteau shot The Testament of Orpheus in the disused Grands Fonds quarry in the Val d'Enfer (Hell Valley) at Les Baux: the site's first artistic use.",src:["carrieres","provence"]},
+    {id:"mdr",yr:"1963–66",nm:"VanDerBeek's Movie-Drome",k:"av",tx:"A grain-silo dome at Stony Point, New York. The audience lay down and looked up at films and slides all over it. He had met Fuller, the dome's champion, at Black Mountain College.",src:["umbcvdb","rhizvdb"]},
     {id:"lsr",yr:"1973",nm:"Laserium",k:"show",tx:"Lasers played live to rock and classical music across the dome, first at Griffith Observatory, then in planetariums across the US and abroad: the frameless dome as a popular music venue.",src:["dryer","sloanmomi"]},
     {id:"ple",yr:"1977",nm:"Plécy's Cathédrale d'Images",k:"av",tx:"Albert Plécy, in search of an 'image totale', projected giant images with music onto the quarry's walls, pillars and floor. One source says Svoboda inspired him in 1975.",src:["artefake","classprov","provence"]},
     {id:"cul",yr:"2012",nm:"Carrières de Lumières",k:"av",tx:"Culturespaces took over Plécy's quarry and projects digitised paintings onto some 10,000 m² of rock inside the hill.",src:["classprov","francefr"]},
@@ -284,9 +290,12 @@ const ID=[
     {id:"sph",yr:"2023",nm:"Sphere, Las Vegas",k:"av",tx:"An LED dome over 17,500 seats. Dolan: inside it you don't get told what to look at. MSG's Dibble called it a planetarium times ten.",src:["apsphere","imersasph"]}],
  l:[["cav","pla","p","The cave again, now as philosophy."],
     ["pla","pan","p","A total picture the viewer cannot step outside, now as a paid show."],
+    ["pan","cin","d","Its inventor built it as a panorama with moving pictures.",["cineowiki"]],
+    ["cin","kie","p","Film all round the audience again, now built into a cinema."],
     ["pan","kie","p","Edges hidden again, now for film."],
     ["kie","fis","p","Endless space, again proposed for a film theatre."],
     ["fis","vor","c","Both were sponsored by Rebay, and Belson turned to abstract film after seeing Fischinger's in 1946; no source shows he knew the dome proposal.",["keefer","belson"]],
+    ["vor","mdr","p","Another dome of moving images, reached through Fuller's geodesics at Black Mountain rather than the planetarium.",["umbcvdb"]],
     ["vor","lsr","c","Garmire, whose laser art started Laserium, visited Belson; Laserium later played Vortex's own dome (1974).",["sloanmomi","dryer"]],
     ["lsr","sph","p","The planetarium as a music venue, scaled up. Sphere's makers compare it to a planetarium but name other sources.",["imersasph"]],
     ["coc","ple","c","The same quarry: the site's own history dates its artistic life from Cocteau's film.",["carrieres"]],
@@ -340,7 +349,7 @@ const srcs=k=>(k||[]).filter(x=>S[x]).map(x=>`<a href="${S[x][1]}" target="_blan
 const F=780,ZOFF=700,DZ=200,RX=420,RY=170,CX=960,CY=430,DT=2*Math.PI/5.2;   // tunnel
 const RD=1500,PSI0=0.36,BOX=[92,1828,246,716];                              // ribbon
 let cam=0,camT=0,rot=Math.PI/2,rotT=Math.PI/2,psi=PSI0,psiB=PSI0,vw=0,FIT={s:1,ox:0,oy:0};
-function spF(n){return Math.min(165,1480/Math.max(1,n-1));}
+function spF(n){return Math.min(165,Math.max(121,1480/Math.max(1,n-1)));}   // at least 121 so cards in a row never overlap; fitRibbon shrinks the whole ribbon when it gets too wide
 const rowY=i=>(i%2?95:-95);
 function ribRaw(t,n){const X=(t-(n-1)/2)*spF(n),lo=Math.floor(t),fr=t-lo,Y=rowY(lo)*(1-fr)+rowY(Math.min(lo+1,n-1))*fr,
  x1=X*Math.cos(psi),z1=X*Math.sin(psi),k=RD/(RD-z1);return {x:x1*k,y:Y*k,k,z:z1};}

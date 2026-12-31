@@ -21,7 +21,7 @@ window.NETGROUPS=[
  ["George Russell (AE)","member","Dublin lodge"],["W.B. Yeats","member","Esoteric Section, 1888–90",1887,1890],["Krishnamurti","core","Groomed as World Teacher; broke away 1929",1909,1929],
  ["Dion Fortune","member","Member before founding her own order",1919,1927],["Talbot Mundy","member","Theosophist novelist; lived at Point Loma"],["Kirkpatrick Brice","member","Theosophist; co-founded the Prometheans"],
  ["Ouspensky","assoc","Theosophical contacts before Gurdjieff"],["Nicholas Roerich","assoc","Theosophical milieu; Helena Roerich translated The Secret Doctrine"],
- ["Hilla Rebay","assoc","Theosophy, Buddhism and astrology shaped her art and advocacy"],["Luigi Russolo","assoc","Took Theosophy as a main basis of his work"],["Oskar Fischinger","assoc","Read Theosophy and anthroposophy"],
+ ["Hilla Rebay","assoc","Theosophy, Buddhism and astrology shaped her art and advocacy"],["Luigi Russolo","assoc","Took Theosophy as a main basis of his work"],["Oskar Fischinger","assoc","Read Theosophy and anthroposophy; knew Krishnamurti in Los Angeles"],
  ["Harry Smith","assoc","Raised by Theosophist parents",1923,1940],["Thomas Edison","member","Joined April 1878, 162nd member; never very active",1878,1890],
  ["Jean Delville","member","First general secretary of the Belgian section, 1911–13"],["Scriabin","assoc","Mixed with Delville's Theosophist circle in Brussels, 1908–10"],
  ["Lawren Harris","member","Theosophist; his abstraction grew from it"],["Jackson Pollock","assoc","Krishnamurti camps at Ojai via his Theosophist teacher",1928,1930]],

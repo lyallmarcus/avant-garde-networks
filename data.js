@@ -855,6 +855,7 @@ G("AntiVJ (Joanie Lemercier)","Robert Henke (Monolake)","Monolake's music scores
 ,G("Charles & Ray Eames","Buckminster Fuller","Glimpses of the USA screened on seven screens inside Fuller's dome, Moscow 1959")
 ,D("Buckminster Fuller","Stan VanDerBeek","Met at Black Mountain College; a deep influence on his Movie-Drome")
 ,D("Josef Albers","Buckminster Fuller","Albers brought Fuller to teach at Black Mountain, 1948")
+,D("Oskar Fischinger","Krishnamurti","In Hollywood Fischinger went to hear him speak (Moritz); Elfriede Fischinger said they knew him")
 ];
 const LAB=["Precursors & early Victorian (to 1860)","High Victorian (1860–1900)","Edwardian & pre-war (1900–1918)","Post-WW1: the 1920s","Inter-war: the 1930s","War & post-WW2: 1940s–50s","1960s & 70s","1980s & 90s: post-punk, industrial & rave","2000s–2020s: live cinema & AV"];
 window.NETDATA={CAT,N,E,LAB};

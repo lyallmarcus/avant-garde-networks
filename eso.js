@@ -33,7 +33,7 @@ window.NETESO={
 "Brion Gysin":[2,"Practised magic; the Dreamachine"],"Nam June Paik":[1,"Zen and the TV Buddha","b"],"Philip Glass":[1,"Tibetan Buddhist practice","b"],
 "Luigi Russolo":[1,"Took Theosophy as a basis of his work"],"Karlheinz Stockhausen":[1,"Urantia Book and Aurobindo shape Licht"],"Talbot Mundy":[2,"Theosophical Society member"],"René Daumal":[2,"Gurdjieff pupil"],
 "Jackson Pollock":[1,"Krishnamurti camps; Theosophist teacher"],"Joseph Beuys":[1,"Anthroposophy"],"Gene Youngblood":[1,"'Cosmic consciousness' as the aim of expanded cinema","b"],"La Monte Young":[1,"Hindustani spiritual practice with Pandit Pran Nath","b"],
-"Corra & Ginna":[1,"Films after Thought-Forms"],"Thomas Wilfred":[1,"Built the Clavilux for a Theosophist group"],"Oskar Fischinger":[1,"Theosophy, anthroposophy, Tibetan Buddhism"],
+"Corra & Ginna":[1,"Films after Thought-Forms"],"Thomas Wilfred":[1,"Built the Clavilux for a Theosophist group"],"Oskar Fischinger":[1,"Theosophy, anthroposophy, Tibetan Buddhism; yoga, astrology and Krishnamurti's talks"],
 "Jordan Belson":[1,"Buddhist and yogic imagery: Samadhi, Chakra"],"James Whitney":[1,"Yoga, alchemy, Jung; Lapis as mandala"],"Toni & Joel Brown":[1,"Leary's Millbrook circle","b"],
 "Bruce Lacey":[1,"Later ritual performances at stone circles (from memory)","b"],"USCO":[1,"Tabernacle environments with Hindu and Buddhist imagery"],"Tomato":[1,"Influenced by Crowley (your info)"],
 "Marian Zazeela":[1,"Dream House; Pran Nath","b"],

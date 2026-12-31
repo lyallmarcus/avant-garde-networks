@@ -97,7 +97,7 @@ window.CONCEPTS.N=[
 ["a_vj","VJ, club visuals & live cinema (1980–)","av",1994,"independent","From Hurrah and acid house to onedotzero and MUTEK. Inherits forms (loops, mandalas, flicker, liquid light) mostly without the beliefs.",[]],
 ["a_tech","Occult AV revival (Technicolor Skull, 2009–)","av",2010,"origin","Anger and Brian Butler billed their light-and-sound shows as magick ritual. Coil, Demdike Stare and Ghost Box are related cases.",[]],
 // ---- counterculture & New Age
-["c_krishna","Krishnamurti: Theosophy's World Teacher (1911–29)","cc",1911,"origin","Raised by Besant and Leadbeater, he dissolved their Order in 1929 and taught independently. Met Campbell in 1924; Huxley's friend at Ojai.",[]],
+["c_krishna","Krishnamurti: Theosophy's World Teacher (1911–29)","cc",1911,"origin","Raised by Besant and Leadbeater, he dissolved their Order in 1929 and taught independently. Met Campbell in 1924; Huxley's friend at Ojai. Fischinger went to his talks in Hollywood; James Whitney later took up his teaching.",["krishnawiki","moritzpriv","jwretro"]],
 ["c_surreal","Surrealist automatism (Breton, 1919–24)","cc",1922,"filtered","Techniques drawn from Spiritualism and psychical research and, in Bauduin's account, stripped of everything spiritual.",["bauduin"]],
 ["c_bukl","Buddhist Lodge of the TS, London (1924)","cc",1925,"origin","Founded by Christmas Humphreys as a Theosophical lodge; it became the Buddhist Society. Watts joined at 15.",["humphreys","budtheo"]],
 ["c_tbd","Evans-Wentz's Tibetan Book of the Dead (1927)","cc",1927,"origin","Titled and framed by a Theosophist. Lopez argues it owes more to Blavatsky than to the lamas.",["lopez","davisbardo"]],

@@ -330,4 +330,5 @@ window.CONCEPTS.E=[
 ["a_bmc","a_drome","d","VanDerBeek befriended Fuller, Cage and Cunningham at Black Mountain, all deeply influential on him","k",["umbcvdb"]],
 ["a_drome","a_exp","d","VanDerBeek, credited with coining 'expanded cinema', is a central case in Youngblood's book (1970)"],
 ["a_vortex","a_glimpses","p","The same years, two routes to images all round: visual music in a planetarium, Cold War information design in a dome","",["colomina"]],
+["c_krishna","a_lumigraph","d","Fischinger went to hear Krishnamurti speak in Hollywood, and Elfriede said they knew him; he also practised yoga and timed his work by astrology. No source ties Krishnamurti to a particular work","k",["moritzpriv","efzoetrope"]],
 ];

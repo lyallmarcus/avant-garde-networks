@@ -8,7 +8,7 @@
 window.NETESO={
 "Swedenborg":[2,"Visionary mystic"],"William Blake":[2,"Visionary; Swedenborgian"],"Eliphas Lévi":[2,"Ritual magician"],
 "Hilla Rebay":[1,"Theosophy, Buddhism and astrology shaped her art and advocacy"],"Frank Lloyd Wright":[1,"Wife Olgivanna was Gurdjieff's pupil; Gurdjieff visited Taliesin (from memory)","b"],
-"Harry Bertoia":[1,"Meditation, stargazing and 'thought-transfer' experiments with the Fischingers (Moritz, 1981)","b"],"John Lennon":[1,"Maharishi's TM, 1968; Crowley on the Sgt Pepper cover","b"],"Mick Jagger":[1,"Scored Anger's Invocation of My Demon Brother","b"],"Jimmy Page":[2,"Crowley collector; bought Boleskine; ran an occult bookshop"],
+"Harry Bertoia":[1,"Meditation, stargazing and 'thought-transfer' experiments with the Fischingers; Brigitta practised astrology and tantric yoga (Moritz, 1981)","b"],"John Lennon":[1,"Maharishi's TM, 1968; Crowley on the Sgt Pepper cover","b"],"Mick Jagger":[1,"Scored Anger's Invocation of My Demon Brother","b"],"Jimmy Page":[2,"Crowley collector; bought Boleskine; ran an occult bookshop"],
 "Marianne Faithfull":[1,"Lilith in Lucifer Rising","b"],"Hitchcock siblings":[1,"Funded Leary's League for Spiritual Discovery at Millbrook","b"],"David Bowie":[1,"Crowley and Kabbalah in his 1970s lyrics"],
 "Daevid Allen":[1,"Gong's invented mythology and spiritual framing","b"],"Gong":[1,"Radio Gnome mythology","b"],"Kirkpatrick Brice":[2,"Theosophist"],"Thomas Edison":[2,"Joined the Theosophical Society, 1878 (inactive)"],
 "Blavatsky":[2,"Founder of Theosophy"],"Olcott":[2,"Co-founder"],"W.Q. Judge":[2,"Co-founder"],"A.P. Sinnett":[2,"Theosophist"],"Anna Kingsford":[2,"Theosophist; Hermetic Society"],"George Russell (AE)":[2,"Theosophist"],
@@ -33,7 +33,7 @@ window.NETESO={
 "Brion Gysin":[2,"Practised magic; the Dreamachine"],"Nam June Paik":[1,"Zen and the TV Buddha","b"],"Philip Glass":[1,"Tibetan Buddhist practice","b"],
 "Luigi Russolo":[1,"Took Theosophy as a basis of his work"],"Karlheinz Stockhausen":[1,"Urantia Book and Aurobindo shape Licht"],"Talbot Mundy":[2,"Theosophical Society member"],"René Daumal":[2,"Gurdjieff pupil"],
 "Jackson Pollock":[1,"Krishnamurti camps; Theosophist teacher"],"Joseph Beuys":[1,"Anthroposophy"],"Gene Youngblood":[1,"'Cosmic consciousness' as the aim of expanded cinema","b"],"La Monte Young":[1,"Hindustani spiritual practice with Pandit Pran Nath","b"],
-"Corra & Ginna":[1,"Films after Thought-Forms"],"Thomas Wilfred":[1,"Built the Clavilux for a Theosophist group"],"Oskar Fischinger":[1,"Theosophy, anthroposophy, Tibetan Buddhism; yoga, astrology and Krishnamurti's talks"],
+"Corra & Ginna":[1,"Films after Thought-Forms"],"Thomas Wilfred":[1,"Built the Clavilux for a Theosophist group"],"Oskar Fischinger":[1,"Theosophy, anthroposophy, Tibetan Buddhism; yoga, astrology and Krishnamurti's talks; mandalas and third-eye images in his films (Moritz, 1979)"],"Galka Scheyer":[1,"Devoted to Krishnamurti (Moritz)","b"],"Ding Le Mei":[2,"Founded the Institute of Mental Physics: yoga and Tibetan-styled teaching"],
 "Jordan Belson":[1,"Buddhist and yogic imagery: Samadhi, Chakra"],"James Whitney":[1,"Yoga, alchemy, Jung; Lapis as mandala"],"Toni & Joel Brown":[1,"Leary's Millbrook circle","b"],
 "Bruce Lacey":[1,"Later ritual performances at stone circles (from memory)","b"],"USCO":[1,"Tabernacle environments with Hindu and Buddhist imagery"],"Tomato":[1,"Influenced by Crowley (your info)"],
 "Marian Zazeela":[1,"Dream House; Pran Nath","b"],

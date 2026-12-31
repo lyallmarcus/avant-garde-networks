@@ -239,6 +239,7 @@ moritzthen:["Moritz, 'You Can't Get Then From Now' (1981), CVM","https://www.cen
 moritzpriv:["Moritz, 'The Private World of Oskar Fischinger', CVM","https://www.centerforvisualmusic.org/MoritzPrivateWorld.htm"],
 efzoetrope:["Fischinger Archive: interview with Elfriede Fischinger (Zoetrope)","http://www.oskarfischinger.org/EFZoetrope.htm"],
 keeferlea:["Keefer, 'Raumlichtmusik' (Leonardo, 2009)","https://leonardo.info/LEA/CreativeData/CD_Keefer.pdf"],
+moritz79:["Moritz, 'Non-Objective Film: The Second Generation' (1979), CVM excerpt","https://www.centerforvisualmusic.org/MoritzNO-OFexcerpt.htm"],
 higheames:["High Museum: Bertoia moved to California in 1943 to work for the Eameses","https://link.mellonfellows.high.org/essay/meaningful-details-eames-office-chairs/"],
 jwretro:["Moritz, James Whitney retrospective notes, CVM","https://www.centerforvisualmusic.org/library/WMJamesWRetro.htm"],
  eflux25:["e-flux: Fischinger, Belson and early immersive cinema (2025)","https://www.e-flux.com/notes/660575/early-20th-century-abstract-cinema-immersive-environments"],

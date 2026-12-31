@@ -251,6 +251,8 @@ const N=[
 ["Ludwig Hirschfeld-Mack","v",3],
 ["Charles Dockum","v",4],
 ["Sara Kathryn Arledge","v",5],
+["Galka Scheyer","x",4],
+["Ding Le Mei","s",5],
 ["Sun Ra","c",6],
 ["Clare Kitson","x",7],
 ["Keith Griffiths","f",7],
@@ -861,6 +863,13 @@ G("AntiVJ (Joanie Lemercier)","Robert Henke (Monolake)","Monolake's music scores
 ,D("James Whitney","Charles Dockum","The Whitney brothers met him at the Pasadena Playhouse, early 1940s (Moritz)")
 ,I("Sara Kathryn Arledge","Maya Deren","Parallel: her Introspection and Deren's A Study in Choreography for Camera pioneered cine-dance, 1946")
 ,D("Moholy-Nagy","Oskar Fischinger","Berlin acquaintances; Moholy rented Fischinger's reel of sound-ornament experiments and showed it in his lectures, 1932 (Elfriede Fischinger); single reels of Fischinger's multi-projector Raumlichtkunst were shown at Moholy's lectures into the early 1930s (Keefer, CVM)")
+,D("Oskar Fischinger","Frank Lloyd Wright","Rebay paid for him to consult Wright in New York about her new museum, May 1944 (Moritz)")
+,I("Charles Dockum","Oskar Fischinger","Dockum's colour organ inspired Fischinger's colour-table set-up (Moritz)")
+,D("Galka Scheyer","Oskar Fischinger","Friends in Los Angeles; long Platonic dialogues (Moritz)")
+,G("Galka Scheyer","Kandinsky","US agent for the Blue Four (Feininger, Klee, Kandinsky, Jawlensky) from 1924")
+,I("Galka Scheyer","Krishnamurti","Devoted to him (Moritz)")
+,G("Hilla Rebay","Ding Le Mei","Friends; she made Fischinger attend his Institute of Mental Physics from July 1943 (Moritz)")
+,D("Ding Le Mei","Oskar Fischinger","Fischinger attended his Institute of Mental Physics from 1943; Elfriede said they knew him")
 ,D("Oskar Fischinger","Krishnamurti","In Hollywood Fischinger went to hear him speak (Moritz); Elfriede Fischinger said they knew him")
 ];
 const LAB=["Precursors & early Victorian (to 1860)","High Victorian (1860–1900)","Edwardian & pre-war (1900–1918)","Post-WW1: the 1920s","Inter-war: the 1930s","War & post-WW2: 1940s–50s","1960s & 70s","1980s & 90s: post-punk, industrial & rave","2000s–2020s: live cinema & AV"];

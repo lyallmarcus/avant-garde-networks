@@ -245,7 +245,7 @@ window.NETYEARS={
 "Roy de Maistre":[1918,1968],
 "Kirkpatrick Brice":[1919,1923],
 "Ludwig Hirschfeld-Mack":[1919,1965],
-"Charles Dockum":[1936,1977],"Sara Kathryn Arledge":[1941,1983],
+"Charles Dockum":[1936,1977],"Sara Kathryn Arledge":[1941,1983],"Galka Scheyer":[1924,1945],"Ding Le Mei":[1927,1972],
 "Sun Ra":[1952,1993],
 "Clare Kitson":[1989,1999],
 "Keith Griffiths":[1980,2000],

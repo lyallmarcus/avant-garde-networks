@@ -103,7 +103,7 @@ window.CONCEPTS.E=[
 ["a_raum","a_absfilm","d","Fischinger's own later films and his Rebay grants"],
 ["o_asia","a_absfilm","c","Fischinger's Tibetan prayer-wheel and Buddhist reading"],
 ["a_absfilm","a_vortex","d","Belson visited Fischinger's Hollywood studio, a 'mecca' for the young California filmmakers; Rebay's museum sponsored both","k",["lacmafisch","eflux25"]],
-["a_absfilm","a_mandala","d","The California 'school' of colour music"],
+["a_absfilm","a_mandala","d","The California 'school' of colour music. Moritz (1979): the younger film-makers were put off by Fischinger's soundtracks and missed the mysticism in his films, yet Belson, James Whitney and Smith each privately rediscovered much of the same spiritual ground","",["moritz79"]],
 ["c_jung","a_mandala","d","Jung's mandala psychology"],
 ["o_asia","a_mandala","d","Yoga, yantra and Buddhist imagery"],
 ["g_rob","a_vortex","p","Immersive projection in a dark space"],

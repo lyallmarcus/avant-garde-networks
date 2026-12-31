@@ -250,6 +250,7 @@ const N=[
 ["Kirkpatrick Brice","x",3],
 ["Ludwig Hirschfeld-Mack","v",3],
 ["Charles Dockum","v",4],
+["Sara Kathryn Arledge","v",5],
 ["Sun Ra","c",6],
 ["Clare Kitson","x",7],
 ["Keith Griffiths","f",7],
@@ -855,6 +856,10 @@ G("AntiVJ (Joanie Lemercier)","Robert Henke (Monolake)","Monolake's music scores
 ,G("Charles & Ray Eames","Buckminster Fuller","Glimpses of the USA screened on seven screens inside Fuller's dome, Moscow 1959")
 ,D("Buckminster Fuller","Stan VanDerBeek","Met at Black Mountain College; a deep influence on his Movie-Drome")
 ,D("Josef Albers","Buckminster Fuller","Albers brought Fuller to teach at Black Mountain, 1948")
+,D("Sara Kathryn Arledge","Charles Dockum","Met him at his MobilColor performances at the Pasadena Playhouse, early 1940s (Moritz)")
+,D("John Whitney","Charles Dockum","The Whitney brothers met him at the Pasadena Playhouse, early 1940s (Moritz)")
+,D("James Whitney","Charles Dockum","The Whitney brothers met him at the Pasadena Playhouse, early 1940s (Moritz)")
+,I("Sara Kathryn Arledge","Maya Deren","Parallel: her Introspection and Deren's A Study in Choreography for Camera pioneered cine-dance, 1946")
 ,D("Oskar Fischinger","Krishnamurti","In Hollywood Fischinger went to hear him speak (Moritz); Elfriede Fischinger said they knew him")
 ];
 const LAB=["Precursors & early Victorian (to 1860)","High Victorian (1860–1900)","Edwardian & pre-war (1900–1918)","Post-WW1: the 1920s","Inter-war: the 1930s","War & post-WW2: 1940s–50s","1960s & 70s","1980s & 90s: post-punk, industrial & rave","2000s–2020s: live cinema & AV"];

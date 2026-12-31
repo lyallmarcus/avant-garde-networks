@@ -238,6 +238,7 @@ rhizvdb:["Rhizome: Stan VanDerBeek's Movie-Drome (2012)","https://old.rhizome.or
 moritzthen:["Moritz, 'You Can't Get Then From Now' (1981), CVM","https://www.centerforvisualmusic.org/WMThenFromNow.htm"],
 moritzpriv:["Moritz, 'The Private World of Oskar Fischinger', CVM","https://www.centerforvisualmusic.org/MoritzPrivateWorld.htm"],
 efzoetrope:["Fischinger Archive: interview with Elfriede Fischinger (Zoetrope)","http://www.oskarfischinger.org/EFZoetrope.htm"],
+higheames:["High Museum: Bertoia moved to California in 1943 to work for the Eameses","https://link.mellonfellows.high.org/essay/meaningful-details-eames-office-chairs/"],
 jwretro:["Moritz, James Whitney retrospective notes, CVM","https://www.centerforvisualmusic.org/library/WMJamesWRetro.htm"],
  eflux25:["e-flux: Fischinger, Belson and early immersive cinema (2025)","https://www.e-flux.com/notes/660575/early-20th-century-abstract-cinema-immersive-environments"],
  rhizomelight:["Rhizome: the San Francisco light show (Locks, Romero, Ham)","https://old.rhizome.org/editorial/2522"],

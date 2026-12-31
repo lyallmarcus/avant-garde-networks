@@ -860,6 +860,7 @@ G("AntiVJ (Joanie Lemercier)","Robert Henke (Monolake)","Monolake's music scores
 ,D("John Whitney","Charles Dockum","The Whitney brothers met him at the Pasadena Playhouse, early 1940s (Moritz)")
 ,D("James Whitney","Charles Dockum","The Whitney brothers met him at the Pasadena Playhouse, early 1940s (Moritz)")
 ,I("Sara Kathryn Arledge","Maya Deren","Parallel: her Introspection and Deren's A Study in Choreography for Camera pioneered cine-dance, 1946")
+,D("Moholy-Nagy","Oskar Fischinger","Berlin acquaintances; Moholy rented Fischinger's reel of sound-ornament experiments and showed it in his lectures, 1932 (Elfriede Fischinger)")
 ,D("Oskar Fischinger","Krishnamurti","In Hollywood Fischinger went to hear him speak (Moritz); Elfriede Fischinger said they knew him")
 ];
 const LAB=["Precursors & early Victorian (to 1860)","High Victorian (1860–1900)","Edwardian & pre-war (1900–1918)","Post-WW1: the 1920s","Inter-war: the 1930s","War & post-WW2: 1940s–50s","1960s & 70s","1980s & 90s: post-punk, industrial & rave","2000s–2020s: live cinema & AV"];
